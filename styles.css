@@ -319,6 +319,81 @@ body {
 }
 .eyebrow.dark { margin-bottom: 20px; color: #718075; }
 
+.arabic-opening {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 16px;
+  width: min(760px, 100%);
+  margin: 0 auto 30px;
+  color: #85505e;
+  font-family: "Amiri", serif;
+  text-align: center;
+}
+
+.arabic-opening p { margin: 0; }
+
+.arabic-prayer {
+  padding: 4px 16px;
+}
+
+.arabic-opening .arabic-basmala {
+  width: fit-content;
+  margin: 0 auto 12px;
+  padding: 0 18px 10px;
+  color: #a95469;
+  border-bottom: 1px solid #e8cbd2;
+  font-size: clamp(25px, 3.8vw, 32px);
+  line-height: 1.4;
+}
+
+.arabic-salawat {
+  font-size: clamp(18px, 2.4vw, 22px);
+  line-height: 1.7;
+}
+
+.arabic-verse {
+  padding: 18px 24px;
+  border-top: 1px solid #e8cbd2;
+  border-bottom: 1px solid #e8cbd2;
+  background: rgba(255, 250, 249, .7);
+  font-size: clamp(18px, 2.4vw, 23px);
+  line-height: 1.9;
+}
+
+.arabic-verse blockquote { margin: 0; }
+.arabic-verse cite {
+  display: block;
+  margin-top: 8px;
+  color: #a77b84;
+  font-size: 16px;
+  font-style: normal;
+}
+
+.arabic-family-invite {
+  position: relative;
+  padding: 22px clamp(18px, 4vw, 36px);
+  border: 1px solid #ead4d9;
+  background:
+    radial-gradient(ellipse at 0 0, rgba(237,194,203,.22), transparent 12rem),
+    rgba(255,255,255,.72);
+  box-shadow: 0 10px 24px rgba(135,82,94,.06);
+  font-size: clamp(18px, 2.4vw, 22px);
+  line-height: 1.9;
+}
+
+.arabic-family-invite::before,
+.arabic-family-invite::after {
+  position: absolute;
+  color: #d7a1ad;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.arabic-family-invite::before { content: "\2740"; top: 8px; right: 10px; }
+.arabic-family-invite::after { content: "\2740"; bottom: 8px; left: 10px; }
+.arabic-family-invite strong { color: #a95469; }
+
 .hero h1 {
   margin: 0;
   font-family: "Cormorant Garamond", serif;
@@ -447,11 +522,19 @@ body {
 .divider { width: 1px; height: 70%; margin: auto; background: #dad6c9; }
 .divider span { display: block; margin: 60px 0 0 -10px; color: var(--gold); background: var(--paper); }
 
+.countdown-heading {
+  margin: 22px 0 0;
+  color: #a95469;
+  font-family: "Amiri", serif;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
 .countdown {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   max-width: 360px;
-  margin: 24px auto 0;
+  margin: 12px auto 0;
 }
 .countdown div { border-right: 1px solid #ddd8cb; }
 .countdown div:last-child { border-right: 0; }
@@ -624,6 +707,10 @@ body {
 
   .invitation-inner { border-width: 7px; outline-offset: -15px; }
   .hero { min-height: 50vh; padding: 58px 20px 38px; }
+  .arabic-opening { gap: 12px; margin-bottom: 24px; }
+  .arabic-verse { padding: 16px 10px; font-size: 18px; }
+  .arabic-family-invite { padding: 20px 16px; font-size: 18px; }
+  .wedding-details { width: calc(100% - 32px); padding: 12px 10px; font-size: 18px; }
   .hero h1 { font-size: clamp(58px, 18vw, 82px); }
   .hero h1 em { display: block; line-height: .7; }
   .invite-text { margin: 16px 0 22px; }
@@ -764,6 +851,64 @@ body {
   letter-spacing: -.025em;
 }
 .hero h1 em { color: #ce8b99; }
+.hero h1 .couple-name-latin {
+  margin-top: 8px;
+  color: #906a72;
+  font-family: "Cormorant Garamond", serif;
+  font-size: .48em;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+.hero h1 .couple-name-arabic {
+  font-family: "Amiri", serif;
+  font-size: .95em;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+.wedding-details {
+  width: min(560px, 86vw);
+  margin: 24px auto 0;
+  padding: 14px 20px;
+  color: #85505e;
+  border: 1px solid #e8cbd2;
+  border-radius: 4px;
+  background: linear-gradient(135deg, rgba(246,226,230,.78), rgba(255,250,249,.96));
+  box-shadow: 0 10px 24px rgba(135,82,94,.07);
+  font-family: "Amiri", serif;
+  font-size: clamp(18px, 2.1vw, 22px);
+  line-height: 1.75;
+}
+.wedding-details p { margin: 2px 0; }
+.wedding-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 5px auto;
+  color: #bd7182;
+}
+.wedding-divider::before,
+.wedding-divider::after {
+  content: "";
+  width: min(120px, 30%);
+  height: 1px;
+  background: #e8cbd2;
+}
+.wedding-divider span { font-size: 20px; line-height: 1; }
+.wedding-details .wedding-day,
+.wedding-details .wedding-venue {
+  color: #a95469;
+  font-weight: 700;
+}
+.wedding-details .wedding-day { font-size: 1.08em; }
+.wedding-details .wedding-time { color: #906a72; }
+.wedding-details .wedding-venue { margin-top: 8px; }
+.wedding-details bdi {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: "Montserrat", sans-serif;
+  font-size: .8em;
+}
 .invite-text { color: #906a72; }
 .date-lockup {
   width: min(460px, 86vw);
