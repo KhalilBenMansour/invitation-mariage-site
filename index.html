@@ -32,29 +32,79 @@
         </div>
       </section>
 
-      <article class="invitation" id="invitation" aria-hidden="true">
+      <section class="invitation" id="invitation" aria-hidden="true">
         <div class="invitation-inner">
           <div class="background-branches" aria-hidden="true">
-            <div class="background-branch branch-left branch-one">
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-blossom">❀</span>
-            </div>
-            <div class="background-branch branch-right branch-two">
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-blossom">❀</span>
-            </div>
-            <div class="background-branch branch-left branch-three">
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-blossom">❀</span>
-            </div>
-            <div class="background-branch branch-right branch-four">
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-leaf"></span><span class="branch-leaf"></span><span class="branch-leaf"></span>
-              <span class="branch-blossom">❀</span>
-            </div>
+            <svg class="tree-svg" viewBox="0 0 900 2400" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="bark" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7d4d31"/>
+                  <stop offset=".45" stop-color="#a46f43"/>
+                  <stop offset=".72" stop-color="#69422d"/>
+                  <stop offset="1" stop-color="#b1844f"/>
+                </linearGradient>
+                <linearGradient id="greenLeaf" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#d5d7a2"/>
+                  <stop offset=".45" stop-color="#77915b"/>
+                  <stop offset="1" stop-color="#405e3d"/>
+                </linearGradient>
+                <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#efdda0"/>
+                  <stop offset=".55" stop-color="#c79a45"/>
+                  <stop offset="1" stop-color="#92702f"/>
+                </linearGradient>
+                <symbol id="leafGreen" viewBox="-30 -12 60 24">
+                  <path d="M-28 0 C-12-18 18-14 28 0 C12 16-14 16-28 0Z" fill="url(#greenLeaf)" stroke="#65784a" stroke-width="1"/>
+                  <path d="M-24 0 C-8 1 9 1 24 0" fill="none" stroke="#aeb88a" stroke-width="1"/>
+                </symbol>
+                <symbol id="leafGold" viewBox="-30 -12 60 24">
+                  <path d="M-28 0 C-12-18 18-14 28 0 C12 16-14 16-28 0Z" fill="url(#goldLeaf)" stroke="#a27a36" stroke-width="1"/>
+                  <path d="M-24 0 C-8 1 9 1 24 0" fill="none" stroke="#ead99a" stroke-width="1"/>
+                </symbol>
+              </defs>
+              <g class="tree-bark">
+                <path d="M-18 2388 C42 2200 74 2010 66 1820 C58 1620 92 1430 78 1220 C64 1010 98 820 70 620 C48 430 82 220 112 28" fill="none" stroke="url(#bark)" stroke-width="18" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M66 1820 C118 1740 154 1648 188 1540" fill="none" stroke="url(#bark)" stroke-width="10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M188 1540 C212 1490 226 1440 232 1388" fill="none" stroke="url(#bark)" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M78 1220 C128 1138 160 1048 186 948" fill="none" stroke="url(#bark)" stroke-width="9" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M186 948 C210 900 224 850 226 806" fill="none" stroke="url(#bark)" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M70 620 C122 552 158 468 178 372" fill="none" stroke="url(#bark)" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M178 372 C198 324 212 272 214 220" fill="none" stroke="url(#bark)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M918 2388 C858 2200 826 2010 834 1820 C842 1620 808 1430 822 1220 C836 1010 802 820 830 620 C852 430 818 220 788 28" fill="none" stroke="url(#bark)" stroke-width="18" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M834 1820 C782 1740 746 1648 712 1540" fill="none" stroke="url(#bark)" stroke-width="10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M712 1540 C688 1490 674 1440 668 1388" fill="none" stroke="url(#bark)" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M822 1220 C772 1138 740 1048 714 948" fill="none" stroke="url(#bark)" stroke-width="9" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M714 948 C690 900 676 850 674 806" fill="none" stroke="url(#bark)" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M830 620 C778 552 742 468 722 372" fill="none" stroke="url(#bark)" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                <path d="M722 372 C702 324 688 272 686 220" fill="none" stroke="url(#bark)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+              </g>
+              <g class="tree-foliage">
+                <use href="#leafGreen" x="138" y="330" width="58" height="24" transform="rotate(-24 167 342)"/>
+                <use href="#leafGold" x="158" y="354" width="52" height="21" transform="rotate(18 184 365)"/>
+                <use href="#leafGreen" x="176" y="378" width="48" height="20" transform="rotate(-8 200 388)"/>
+                <use href="#leafGold" x="194" y="208" width="46" height="19" transform="rotate(28 217 217)"/>
+                <use href="#leafGreen" x="148" y="884" width="60" height="24" transform="rotate(-26 178 896)"/>
+                <use href="#leafGold" x="166" y="912" width="54" height="22" transform="rotate(16 193 923)"/>
+                <use href="#leafGreen" x="188" y="790" width="46" height="19" transform="rotate(-12 211 800)"/>
+                <use href="#leafGold" x="202" y="818" width="48" height="20" transform="rotate(32 226 828)"/>
+                <use href="#leafGreen" x="148" y="1500" width="62" height="25" transform="rotate(-18 179 1512)"/>
+                <use href="#leafGold" x="168" y="1530" width="56" height="23" transform="rotate(24 196 1542)"/>
+                <use href="#leafGreen" x="190" y="1380" width="48" height="20" transform="rotate(-10 214 1390)"/>
+                <use href="#leafGold" x="210" y="1410" width="50" height="20" transform="rotate(30 235 1420)"/>
+                <use href="#leafGreen" x="704" y="330" width="58" height="24" transform="rotate(24 733 342)"/>
+                <use href="#leafGold" x="690" y="354" width="52" height="21" transform="rotate(-18 716 365)"/>
+                <use href="#leafGreen" x="676" y="378" width="48" height="20" transform="rotate(8 700 388)"/>
+                <use href="#leafGold" x="660" y="208" width="46" height="19" transform="rotate(-28 683 217)"/>
+                <use href="#leafGreen" x="692" y="884" width="60" height="24" transform="rotate(26 722 896)"/>
+                <use href="#leafGold" x="680" y="912" width="54" height="22" transform="rotate(-16 707 923)"/>
+                <use href="#leafGreen" x="666" y="790" width="46" height="19" transform="rotate(12 689 800)"/>
+                <use href="#leafGold" x="650" y="818" width="48" height="20" transform="rotate(-32 674 828)"/>
+                <use href="#leafGreen" x="690" y="1500" width="62" height="25" transform="rotate(18 721 1512)"/>
+                <use href="#leafGold" x="676" y="1530" width="56" height="23" transform="rotate(-24 704 1542)"/>
+                <use href="#leafGreen" x="662" y="1380" width="48" height="20" transform="rotate(10 686 1390)"/>
+                <use href="#leafGold" x="640" y="1410" width="50" height="20" transform="rotate(-30 665 1420)"/>
+              </g>
+            </svg>
           </div>
           <header class="hero">
             <div class="arabic-opening" lang="ar" dir="rtl">
@@ -171,7 +221,7 @@
             <small>خليل و وفاء · 26 septembre 2027</small>
           </footer>
         </div>
-      </article>
+      </section>
     </main>
     <script src="script.js"></script>
   </body>

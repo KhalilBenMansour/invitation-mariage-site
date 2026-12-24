@@ -1168,63 +1168,35 @@ body {
   overflow: hidden;
   pointer-events: none;
 }
-.background-branch {
-  --branch-angle: -6deg;
-  --branch-sway: 3deg;
+.tree-svg {
   position: absolute;
-  width: 190px;
-  height: 380px;
-  opacity: .2;
-  transform-origin: 50% 90%;
-  animation: branch-sway 9s ease-in-out infinite;
-}
-.background-branch::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 47%;
-  width: 58%;
+  inset: 0;
+  width: 100%;
   height: 100%;
-  border-left: 2px solid #bd8290;
-  border-radius: 50%;
-  transform: rotate(12deg);
+  overflow: visible;
+  filter: drop-shadow(3px 5px 5px rgba(91,62,38,.14));
+  transform-origin: 50% 20%;
+  animation: tree-sway 18s ease-in-out infinite;
 }
-.branch-left { left: -95px; }
-.branch-right {
-  right: -95px;
-  --branch-angle: 6deg;
-  --branch-sway: -3deg;
-  scale: -1 1;
+.tree-bark {
+  opacity: .58;
+  mix-blend-mode: multiply;
 }
-.branch-one { top: 8%; }
-.branch-two { top: 32%; animation-delay: -2s; }
-.branch-three { top: 57%; animation-delay: -4s; }
-.branch-four { top: 81%; animation-delay: -6s; }
-.branch-leaf {
-  position: absolute;
-  width: 48px;
-  height: 21px;
-  border: 1px solid rgba(169,99,116,.55);
-  border-radius: 100% 0 100% 0;
-  background: rgba(223,177,187,.24);
-  transform-origin: right bottom;
-  animation: leaf-quiver 5s ease-in-out infinite;
+.tree-foliage {
+  opacity: .48;
+  transform-origin: 50% 50%;
 }
-.branch-leaf:nth-child(odd) { left: 18%; }
-.branch-leaf:nth-child(even) { left: 53%; transform: rotate(55deg); }
-.branch-leaf:nth-child(1),
-.branch-leaf:nth-child(2) { top: 12%; }
-.branch-leaf:nth-child(3),
-.branch-leaf:nth-child(4) { top: 34%; }
-.branch-leaf:nth-child(5),
-.branch-leaf:nth-child(6) { top: 57%; }
-.branch-blossom {
-  position: absolute;
-  top: -8px;
-  left: 43%;
-  color: #c77d8e;
-  font-size: 27px;
-  line-height: 1;
+
+.hero,
+.info-card.ceremony,
+.map-section,
+.rsvp {
+  z-index: 3 !important;
+}
+.info-card.reception,
+.celebration {
+  z-index: 6;
+  box-shadow: 0 14px 38px rgba(116,92,67,.12);
 }
 
 .intro::before,
@@ -1235,8 +1207,7 @@ body {
 .arabic-family-invite::after,
 .preview-flower,
 .wedding-divider span,
-.celebration-flower,
-.branch-blossom {
+.celebration-flower {
   animation: floral-drift 7s ease-in-out infinite;
 }
 .intro::after,
@@ -1249,16 +1220,10 @@ body {
 .wedding-divider span { display: inline-block; }
 .arabic-family-invite::after { animation-delay: -2s; }
 .celebration-flower.flower-left { animation-delay: -1.5s; }
-.branch-blossom { animation-duration: 5s; }
-.branch-leaf:nth-child(2n) { animation-delay: -2s; }
-.branch-leaf:nth-child(3n) { animation-delay: -3.5s; }
 
-@keyframes branch-sway {
-  0%, 100% { transform: rotate(var(--branch-angle)); }
-  50% { transform: rotate(calc(var(--branch-angle) + var(--branch-sway))); }
-}
-@keyframes leaf-quiver {
-  50% { rotate: 7deg; }
+@keyframes tree-sway {
+  0%, 100% { transform: rotate(-.2deg); }
+  50% { transform: rotate(.2deg); }
 }
 @keyframes floral-drift {
   0%, 100% { translate: 0 0; rotate: 0deg; }
@@ -1266,8 +1231,7 @@ body {
 }
 
 @media (max-width: 680px) {
-  .background-branch { width: 155px; height: 320px; }
-  .branch-left { left: -82px; }
-  .branch-right { right: -82px; }
-  .branch-leaf { width: 39px; height: 17px; }
+  .tree-svg { width: 130%; left: -15%; }
+  .tree-bark { opacity: .78; }
+  .tree-foliage { opacity: .72; }
 }
